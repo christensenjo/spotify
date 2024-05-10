@@ -134,7 +134,7 @@ export default {
 
       try {
         const response = await axios.post(
-          "http://localhost:5173/api/token",
+          "https://spotify-five-kohl.vercel.app/api/token",
           querystring.stringify({
             code: spotifyStore.code,
             redirect_uri,
