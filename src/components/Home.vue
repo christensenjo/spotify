@@ -30,8 +30,8 @@
     import querystring from 'querystring'
 
     import ContentCard from './ContentCard.vue'
+    import { client_id } from './secrets'
 
-    const client_id = '8c889c344b474adcae45b280704239fe'
     const redirect_uri = 'https://spotify-five-kohl.vercel.app/my-music'
 
     const generateRandomString = function(length) {
